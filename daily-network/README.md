@@ -2,6 +2,8 @@
 
 2026 年发布的[官方合集](https://space.bilibili.com/360996402/channel/collectiondetail?sid=9033415)共有 85 期（09-07 至 11-30）。日期索引、题图和原视频链接已覆盖全部 85 期，其中 16 题已补完整讲解，69 题解析待核对。2025 年 80 题保存在 Git 历史。
 
+- [2026 全集 HTML（85 题合一 · 支持筛选与打印）](2026/daily-network-2026.html) · [A4 PDF](2026/daily-network-2026.pdf)
+- [2026 难度与 408 真题预判分析](2026/ANALYSIS.md)
 - [2026 日期索引](2026/README.md)
 - [返回总目录](../README.md)
 
