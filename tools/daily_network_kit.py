@@ -20,6 +20,7 @@ DN_DIR = ROOT / "daily-network" / "2026"
 DATA_PATH = DN_DIR / "questions.json"
 HTML_PATH = DN_DIR / "daily-network-2026.html"
 PDF_PATH = DN_DIR / "daily-network-2026.pdf"
+CROPS_DIR = DN_DIR / "crops"
 
 TEMPLATE_CSS = """\
 @font-face {
@@ -810,6 +811,71 @@ def export_pdf() -> Path:
     return PDF_PATH
 
 
+def crop_images() -> list[Path]:
+    from playwright.sync_api import sync_playwright
+
+    if not HTML_PATH.exists():
+        raise FileNotFoundError(f"Missing HTML: {HTML_PATH}")
+    if not DATA_PATH.exists():
+        raise FileNotFoundError(f"Missing data: {DATA_PATH}")
+
+    items = json.loads(DATA_PATH.read_text(encoding="utf-8"))
+    CROPS_DIR.mkdir(parents=True, exist_ok=True)
+
+    chromium_path = (
+        os.environ.get("PAST_PAPERS_CHROMIUM")
+        or shutil.which("google-chrome")
+        or shutil.which("chromium")
+    )
+    crop_css = """
+    .toolbar, .q-meta, .cover-page, .section-title {
+      display: none !important;
+    }
+    html, body {
+      background: #ffffff !important;
+      margin: 0 !important;
+      padding: 0 !important;
+    }
+    .exam-wrapper {
+      width: 675px !important;
+      margin: 0 !important;
+      box-shadow: none !important;
+      background: #ffffff !important;
+    }
+    .exam-body {
+      padding: 0 !important;
+    }
+    article.question {
+      margin: 0 !important;
+      padding: 12px 16px !important;
+      background: #ffffff !important;
+    }
+    """
+
+    outputs: list[Path] = []
+    with sync_playwright() as p:
+        browser = p.chromium.launch(executable_path=chromium_path)
+        page = browser.new_page(
+            viewport={"width": 760, "height": 900},
+            device_scale_factor=2,
+        )
+        page.goto(HTML_PATH.resolve().as_uri(), wait_until="load")
+        page.evaluate("document.fonts.ready")
+        page.add_style_tag(content=crop_css)
+        page.evaluate("document.fonts.ready")
+
+        for q in items:
+            qid = q["id"]
+            loc = page.locator(f"article.question#q-{qid}")
+            loc.scroll_into_view_if_needed()
+            out_path = CROPS_DIR / f"{qid}.png"
+            loc.screenshot(path=str(out_path))
+            outputs.append(out_path)
+
+        browser.close()
+    return outputs
+
+
 def audit() -> tuple[bool, list[str]]:
     issues: list[str] = []
     if not HTML_PATH.exists():
@@ -861,8 +927,24 @@ def audit() -> tuple[bool, list[str]]:
     else:
         issues.append(f"Missing PDF: {PDF_PATH}")
 
+    crop_ok = 0
+    crop_total = 85
+    if DATA_PATH.exists():
+        items = json.loads(DATA_PATH.read_text(encoding="utf-8"))
+        crop_total = len(items)
+        for q in items:
+            cp = CROPS_DIR / f"{q['id']}.png"
+            if not cp.exists():
+                issues.append(f"Missing crop: {cp}")
+            elif cp.stat().st_size <= 2048:
+                issues.append(f"Crop too small (<=2KB): {cp} ({cp.stat().st_size} bytes)")
+            else:
+                crop_ok += 1
+    else:
+        issues.append(f"Missing data: {DATA_PATH}")
+
     status = "PASS" if not issues else "FAIL"
-    print(f"[{status}] daily-network-2026: Q={len(articles)}/85 | svgs={len(svgs)} | pdf_pages={pages}")
+    print(f"[{status}] daily-network-2026: Q={len(articles)}/85 | svgs={len(svgs)} | pdf_pages={pages} | crops={crop_ok}/{crop_total}")
     for iss in issues:
         print(f"  - {iss}")
     return len(issues) == 0, issues
@@ -870,7 +952,7 @@ def audit() -> tuple[bool, list[str]]:
 
 def main() -> int:
     parser = argparse.ArgumentParser(description="Daily-network 2026 unified HTML/PDF kit")
-    parser.add_argument("cmd", choices=["build", "export", "audit", "all"])
+    parser.add_argument("cmd", choices=["build", "export", "crop", "audit", "all"])
     args = parser.parse_args()
 
     if args.cmd in ("build", "all"):
@@ -879,6 +961,9 @@ def main() -> int:
     if args.cmd in ("export", "all"):
         out = export_pdf()
         print(f"Exported {out} ({out.stat().st_size:,} bytes)")
+    if args.cmd in ("crop", "all"):
+        outs = crop_images()
+        print(f"Cropped {len(outs)} images to {CROPS_DIR}")
     if args.cmd in ("audit", "all"):
         ok, _ = audit()
         return 0 if ok else 1
