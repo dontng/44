@@ -644,7 +644,17 @@ def render_question_article(q: dict, seq_num: int) -> str:
     diff_cls = "q-meta-tag tag-hard" if diff in ("略高于真题", "显著高于真题/工程拓展") else "q-meta-tag"
     pred_cls = "q-meta-tag tag-hot" if pred == "精准预判/新大纲热点" else "q-meta-tag"
 
-    links = [f'<a href="{html_lib.escape(q["md_page"])}">笔记/解析</a>']
+    chap_to_part = {
+        "概述": "part01-overview-phy.md",
+        "物理层": "part01-overview-phy.md",
+        "数据链路层": "part02-datalink.md",
+        "网络层": "part03-network.md",
+        "传输层": "part04-transport-app.md",
+        "应用层": "part04-transport-app.md",
+        "跨层综合": "part05-cross-layer.md",
+    }
+    part_file = chap_to_part.get(chap, "README.md")
+    links = [f'<a href="{part_file}">分册解析</a>']
     if q.get("video_url"):
         links.append(f'<a href="{html_lib.escape(q["video_url"])}" target="_blank" rel="noopener">原视频</a>')
     links_html = "".join(links)

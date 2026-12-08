@@ -8,7 +8,7 @@
 
 ### 选择题1｜2026-0914（各层可靠传输机制辨析）
 
-> 408对标：对标真题 · 考向：易错细节防坑 · [原题页面](0914.md) · [视频讲解](https://www.bilibili.com/video/BV1kRYY6nEPo/)
+> 408对标：对标真题 · 考向：易错细节防坑 · [视频讲解](https://www.bilibili.com/video/BV1kRYY6nEPo/)
 
 <img src="crops/0914.png" alt="2026-0914" width="683" style="display: block; width: 42.67em; max-width: 100%; height: auto; margin: 12px 0;">
 
@@ -28,7 +28,7 @@
 
 ### 选择题2｜2026-0916（协议封装与传输效率）
 
-> 408对标：对标真题 · 考向：高频母题 · [原题页面](0916.md) · [视频讲解](https://www.bilibili.com/video/BV14zex63EmJ/)
+> 408对标：对标真题 · 考向：高频母题 · [视频讲解](https://www.bilibili.com/video/BV14zex63EmJ/)
 
 <img src="crops/0916.png" alt="2026-0916" width="683" style="display: block; width: 42.67em; max-width: 100%; height: auto; margin: 12px 0;">
 
@@ -52,7 +52,7 @@
 
 ### 选择题3｜2026-0922（IP首部对齐与最小帧长）
 
-> 408对标：对标真题 · 考向：易错细节防坑 · [原题页面](0922.md) · [视频讲解](https://www.bilibili.com/video/BV1HthB64EjY/)
+> 408对标：对标真题 · 考向：易错细节防坑 · [视频讲解](https://www.bilibili.com/video/BV1HthB64EjY/)
 
 <img src="crops/0922.png" alt="2026-0922" width="683" style="display: block; width: 42.67em; max-width: 100%; height: auto; margin: 12px 0;">
 
@@ -75,7 +75,7 @@
 
 ### 选择题4｜2026-0928（子网划分与互连设备选型）
 
-> 408对标：对标真题 · 考向：高频母题 · [原题页面](0928.md) · [视频讲解](https://www.bilibili.com/video/BV1s9h16QE7U/)
+> 408对标：对标真题 · 考向：高频母题 · [视频讲解](https://www.bilibili.com/video/BV1s9h16QE7U/)
 
 <img src="crops/0928.png" alt="2026-0928" width="683" style="display: block; width: 42.67em; max-width: 100%; height: auto; margin: 12px 0;">
 
@@ -95,7 +95,7 @@
 
 ### 选择题5｜2026-1014（广播MAC帧封装协议识别）
 
-> 408对标：对标真题 · 考向：易错细节防坑 · [原题页面](1014.md) · [视频讲解](https://www.bilibili.com/video/BV1ofpk6GEtz/)
+> 408对标：对标真题 · 考向：易错细节防坑 · [视频讲解](https://www.bilibili.com/video/BV1ofpk6GEtz/)
 
 <img src="crops/1014.png" alt="2026-1014" width="683" style="display: block; width: 42.67em; max-width: 100%; height: auto; margin: 12px 0;">
 
@@ -117,7 +117,7 @@
 
 ### 选择题6｜2026-1031（各层协议检错技术汇总）
 
-> 408对标：低于真题 · 考向：易错细节防坑 · [原题页面](1031.md) · [视频讲解](https://www.bilibili.com/video/BV1LDxe64EXT/)
+> 408对标：低于真题 · 考向：易错细节防坑 · [视频讲解](https://www.bilibili.com/video/BV1LDxe64EXT/)
 
 <img src="crops/1031.png" alt="2026-1031" width="683" style="display: block; width: 42.67em; max-width: 100%; height: auto; margin: 12px 0;">
 
@@ -136,7 +136,7 @@
 
 ### 选择题7｜2026-1108（常见协议的传输层协议）
 
-> 408对标：对标真题 · 考向：易错细节防坑 · [原题页面](1108.md)
+> 408对标：对标真题 · 考向：易错细节防坑
 
 <img src="crops/1108.png" alt="2026-1108" width="683" style="display: block; width: 42.67em; max-width: 100%; height: auto; margin: 12px 0;">
 
@@ -156,7 +156,7 @@
 
 ### 选择题8｜2026-1120（IPv4与TCP最大载荷）
 
-> 408对标：对标真题 · 考向：高频母题 · [原题页面](1120.md)
+> 408对标：对标真题 · 考向：高频母题
 
 <img src="crops/1120.png" alt="2026-1120" width="683" style="display: block; width: 42.67em; max-width: 100%; height: auto; margin: 12px 0;">
 
@@ -181,7 +181,7 @@
 
 ### 综合题1｜2026-1004（静态路由表与PING/ARP综合）
 
-> 408对标：对标真题 · 考向：高频母题 · [原题页面](1004.md) · [视频讲解](https://www.bilibili.com/video/BV1x5HY6tECb/)
+> 408对标：对标真题 · 考向：高频母题 · [视频讲解](https://www.bilibili.com/video/BV1x5HY6tECb/)
 
 <img src="crops/1004.png" alt="2026-1004" width="683" style="display: block; width: 42.67em; max-width: 100%; height: auto; margin: 12px 0;">
 
@@ -237,7 +237,7 @@
 
 ### 综合题2｜2026-1008（以太网IP与TCP抓包解析）
 
-> 408对标：略高于真题 · 考向：高频母题 · [原题页面](1008.md) · [视频讲解](https://www.bilibili.com/video/BV1dCHU6XEqo/)
+> 408对标：略高于真题 · 考向：高频母题 · [视频讲解](https://www.bilibili.com/video/BV1dCHU6XEqo/)
 
 <img src="crops/1008.png" alt="2026-1008" width="683" style="display: block; width: 42.67em; max-width: 100%; height: auto; margin: 12px 0;">
 
@@ -286,7 +286,7 @@
 
 ### 综合题3｜2026-1018（子网路由协议与HTTP时延综合）
 
-> 408对标：略高于真题 · 考向：高频母题 · [原题页面](1018.md) · [视频讲解](https://www.bilibili.com/video/BV1S7Ji6KEgE/)
+> 408对标：略高于真题 · 考向：高频母题 · [视频讲解](https://www.bilibili.com/video/BV1S7Ji6KEgE/)
 
 <img src="crops/1018.png" alt="2026-1018" width="683" style="display: block; width: 42.67em; max-width: 100%; height: auto; margin: 12px 0;">
 
@@ -349,7 +349,7 @@
 
 ### 综合题4｜2026-1114（FTP与TCP拥塞控制综合）
 
-> 408对标：对标真题 · 考向：高频母题 · [原题页面](1114.md)
+> 408对标：对标真题 · 考向：高频母题
 
 <img src="crops/1114.png" alt="2026-1114" width="683" style="display: block; width: 42.67em; max-width: 100%; height: auto; margin: 12px 0;">
 
@@ -399,7 +399,7 @@
 
 ### 综合题5｜2026-1122（DHCP/DNS/交换机/NAT综合）
 
-> 408对标：对标真题 · 考向：高频母题 · [原题页面](1122.md)
+> 408对标：对标真题 · 考向：高频母题
 
 <img src="crops/1122.png" alt="2026-1122" width="683" style="display: block; width: 42.67em; max-width: 100%; height: auto; margin: 12px 0;">
 

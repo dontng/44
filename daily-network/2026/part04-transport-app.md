@@ -8,7 +8,7 @@
 
 ### 选择题1｜2026-0920（TCP序号空间与传输时延）
 
-> 408对标：对标真题 · 考频价值：高频母题 · [单题页](0920.md) · [原讲解视频](https://www.bilibili.com/video/BV1ieee62E6u/)
+> 408对标：对标真题 · 考频价值：高频母题 · [原讲解视频](https://www.bilibili.com/video/BV1ieee62E6u/)
 
 <img src="crops/0920.png" alt="2026-0920" width="683" style="display: block; width: 42.67em; max-width: 100%; height: auto; margin: 12px 0;">
 
@@ -32,7 +32,7 @@
 
 ### 选择题2｜2026-0921（DHCP中继代理报文IP地址）
 
-> 408对标：略高于真题 · 考频价值：易错细节防坑 · [单题页](0921.md) · [原讲解视频](https://www.bilibili.com/video/BV1Duei6rEbm/)
+> 408对标：略高于真题 · 考频价值：易错细节防坑 · [原讲解视频](https://www.bilibili.com/video/BV1Duei6rEbm/)
 
 <img src="crops/0921.png" alt="2026-0921" width="683" style="display: block; width: 42.67em; max-width: 100%; height: auto; margin: 12px 0;">
 
@@ -55,7 +55,7 @@
 
 ### 选择题3｜2026-1012（UDP首部十六进制解析）
 
-> 408对标：对标真题 · 考频价值：高频母题 · [单题页](1012.md) · [原讲解视频](https://www.bilibili.com/video/BV1vEpQ6hETc/)
+> 408对标：对标真题 · 考频价值：高频母题 · [原讲解视频](https://www.bilibili.com/video/BV1vEpQ6hETc/)
 
 <img src="crops/1012.png" alt="2026-1012" width="683" style="display: block; width: 42.67em; max-width: 100%; height: auto; margin: 12px 0;">
 
@@ -78,7 +78,7 @@
 
 ### 选择题4｜2026-1020（URL格式与分层封装）
 
-> 408对标：低于真题 · 考频价值：易错细节防坑 · [单题页](1020.md) · [原讲解视频](https://www.bilibili.com/video/BV1MQJR6REB8/)
+> 408对标：低于真题 · 考频价值：易错细节防坑 · [原讲解视频](https://www.bilibili.com/video/BV1MQJR6REB8/)
 
 <img src="crops/1020.png" alt="2026-1020" width="683" style="display: block; width: 42.67em; max-width: 100%; height: auto; margin: 12px 0;">
 
@@ -98,7 +98,7 @@
 
 ### 选择题5｜2026-1021（TCP连接建立与释放）
 
-> 408对标：对标真题 · 考频价值：高频母题 · [单题页](1021.md) · [原讲解视频](https://www.bilibili.com/video/BV1M3nK6QEiB/)
+> 408对标：对标真题 · 考频价值：高频母题 · [原讲解视频](https://www.bilibili.com/video/BV1M3nK6QEiB/)
 
 <img src="crops/1021.png" alt="2026-1021" width="683" style="display: block; width: 42.67em; max-width: 100%; height: auto; margin: 12px 0;">
 
@@ -118,7 +118,7 @@
 
 ### 选择题6｜2026-1024（TCP拥塞控制与发送窗口）
 
-> 408对标：对标真题 · 考频价值：高频母题 · [单题页](1024.md) · [原讲解视频](https://www.bilibili.com/video/BV1vUnY63EFX/)
+> 408对标：对标真题 · 考频价值：高频母题 · [原讲解视频](https://www.bilibili.com/video/BV1vUnY63EFX/)
 
 <img src="crops/1024.png" alt="2026-1024" width="683" style="display: block; width: 42.67em; max-width: 100%; height: auto; margin: 12px 0;">
 
@@ -146,7 +146,7 @@
 
 ### 选择题7｜2026-1028（高速网络序号绕回与位数）
 
-> 408对标：略高于真题 · 考频价值：易错细节防坑 · [单题页](1028.md) · [原讲解视频](https://www.bilibili.com/video/BV1Wbxu6vE9w/)
+> 408对标：略高于真题 · 考频价值：易错细节防坑 · [原讲解视频](https://www.bilibili.com/video/BV1Wbxu6vE9w/)
 
 <img src="crops/1028.png" alt="2026-1028" width="683" style="display: block; width: 42.67em; max-width: 100%; height: auto; margin: 12px 0;">
 
@@ -171,7 +171,7 @@
 
 ### 选择题8｜2026-1030（HTTP Cookie机制与作用）
 
-> 408对标：低于真题 · 考频价值：高频母题 · [单题页](1030.md) · [原讲解视频](https://www.bilibili.com/video/BV1AnxN6sER2/)
+> 408对标：低于真题 · 考频价值：高频母题 · [原讲解视频](https://www.bilibili.com/video/BV1AnxN6sER2/)
 
 <img src="crops/1030.png" alt="2026-1030" width="683" style="display: block; width: 42.67em; max-width: 100%; height: auto; margin: 12px 0;">
 
@@ -192,7 +192,7 @@
 
 ### 选择题9｜2026-1102（客户/服务器(C/S)模型）
 
-> 408对标：低于真题 · 考频价值：易错细节防坑 · [单题页](1102.md) · [原讲解视频](https://www.bilibili.com/video/BV15qxx6PEt8/)
+> 408对标：低于真题 · 考频价值：易错细节防坑 · [原讲解视频](https://www.bilibili.com/video/BV15qxx6PEt8/)
 
 <img src="crops/1102.png" alt="2026-1102" width="683" style="display: block; width: 42.67em; max-width: 100%; height: auto; margin: 12px 0;">
 
@@ -212,7 +212,7 @@
 
 ### 选择题10｜2026-1103（FTP被动模式数据端口）
 
-> 408对标：对标真题 · 考频价值：易错细节防坑 · [单题页](1103.md) · [原讲解视频](https://www.bilibili.com/video/BV1Cy4c6LEbY/)
+> 408对标：对标真题 · 考频价值：易错细节防坑 · [原讲解视频](https://www.bilibili.com/video/BV1Cy4c6LEbY/)
 
 <img src="crops/1103.png" alt="2026-1103" width="683" style="display: block; width: 42.67em; max-width: 100%; height: auto; margin: 12px 0;">
 
@@ -234,7 +234,7 @@
 
 ### 选择题11｜2026-1104（DHCP报文交互顺序）
 
-> 408对标：低于真题 · 考频价值：高频母题 · [单题页](1104.md) · [原讲解视频](https://www.bilibili.com/video/BV19fxm6tEaW/)
+> 408对标：低于真题 · 考频价值：高频母题 · [原讲解视频](https://www.bilibili.com/video/BV19fxm6tEaW/)
 
 <img src="crops/1104.png" alt="2026-1104" width="683" style="display: block; width: 42.67em; max-width: 100%; height: auto; margin: 12px 0;">
 
@@ -257,7 +257,7 @@
 
 ### 选择题12｜2026-1111（TCP三次握手状态与序号）
 
-> 408对标：对标真题 · 考频价值：高频母题 · [单题页](1111.md)
+> 408对标：对标真题 · 考频价值：高频母题
 
 <img src="crops/1111.png" alt="2026-1111" width="683" style="display: block; width: 42.67em; max-width: 100%; height: auto; margin: 12px 0;">
 
@@ -279,7 +279,7 @@
 
 ### 选择题13｜2026-1112（TCP四次挥手状态转换）
 
-> 408对标：低于真题 · 考频价值：高频母题 · [单题页](1112.md)
+> 408对标：低于真题 · 考频价值：高频母题
 
 <img src="crops/1112.png" alt="2026-1112" width="683" style="display: block; width: 42.67em; max-width: 100%; height: auto; margin: 12px 0;">
 
@@ -299,7 +299,7 @@
 
 ### 选择题14｜2026-1117（TCP拥塞控制）
 
-> 408对标：对标真题 · 考频价值：高频母题 · [单题页](1117.md)
+> 408对标：对标真题 · 考频价值：高频母题
 
 <img src="crops/1117.png" alt="2026-1117" width="683" style="display: block; width: 42.67em; max-width: 100%; height: auto; margin: 12px 0;">
 
@@ -324,7 +324,7 @@
 
 ### 选择题15｜2026-1118（TCP计时器）
 
-> 408对标：低于真题 · 考频价值：易错细节防坑 · [单题页](1118.md)
+> 408对标：低于真题 · 考频价值：易错细节防坑
 
 <img src="crops/1118.png" alt="2026-1118" width="683" style="display: block; width: 42.67em; max-width: 100%; height: auto; margin: 12px 0;">
 
@@ -344,7 +344,7 @@
 
 ### 选择题16｜2026-1121（DHCP配置参数）
 
-> 408对标：对标真题 · 考频价值：易错细节防坑 · [单题页](1121.md)
+> 408对标：对标真题 · 考频价值：易错细节防坑
 
 <img src="crops/1121.png" alt="2026-1121" width="683" style="display: block; width: 42.67em; max-width: 100%; height: auto; margin: 12px 0;">
 
@@ -364,7 +364,7 @@
 
 ### 综合题1｜2026-1107（FTP连接次数与工作模式）
 
-> 408对标：对标真题 · 考频价值：高频母题 · [单题页](1107.md)
+> 408对标：对标真题 · 考频价值：高频母题
 
 <img src="crops/1107.png" alt="2026-1107" width="683" style="display: block; width: 42.67em; max-width: 100%; height: auto; margin: 12px 0;">
 

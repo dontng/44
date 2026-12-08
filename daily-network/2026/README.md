@@ -2,7 +2,7 @@
 
 [总目录](../README.md) · [85 题合一 HTML（支持筛选与打印）](daily-network-2026.html) · [A4 PDF](daily-network-2026.pdf) · [难度与 408 真题对标分析](ANALYSIS.md)
 
-截至 2026-12-08，[官方合集](https://space.bilibili.com/360996402/channel/collectiondetail?sid=9033415) 共 85 期，日期为 09-07 至 11-30。85 期的题图和原视频链接均已收齐，并已按本仓 `past_papers/html/` 统一排版规范转为单页语义化 HTML 与内联矢量 SVG（22 幅题图，零位图依赖，维护工具见 `tools/daily_network_kit.py`）。其中 09-07 至 09-22 共 16 题已补完整讲解，09-23 至 11-30 共 69 题解析待核对。年份按本目录的发布年度记录。
+截至 2026-12-08，[官方合集](https://space.bilibili.com/360996402/channel/collectiondetail?sid=9033415) 共 85 期（09-07 至 11-30），已全部重排为 5 册 `sprint40` 风格分章刷题包及统一 HTML/PDF（内含 22 幅手绘矢量 SVG、85 张单题切图与完整折叠解析）。原逐日截图（`assets/`）及单日页面（`0907.md`–`1130.md`）已下线归入 Git 历史。
 
 ## 分章刷题包（85 题）
 
@@ -14,92 +14,92 @@
 | [Part 04｜传输层与应用层](part04-transport-app.md) | 传输层＋应用层 | 17 题 | 16 选择＋1 综合 |
 | [Part 05｜跨层综合与真题大题专项](part05-cross-layer.md) | 跨层综合 | 13 题 | 8 选择＋5 综合 |
 
-## 按日期索引
+## 85 期速查表
 
-| 日期 | 原题实际考点 | 状态 |
-| --- | --- | --- |
-| [09-07](0907.md) | 分层体系结构的协议与服务 | 已解析 |
-| [09-08](0908.md) | 香农上限与首比特到达 | 已解析 |
-| [09-09](0909.md) | 12位信息的海明冗余位数 | 已解析 |
-| [09-10](0910.md) | 双容量约束下的CSMA/CD最短帧 | 已解析 |
-| [09-11](0911.md) | /24完整划为五个CIDR块 | 已解析 |
-| [09-12](0912.md) | 不额外覆盖的精确路由聚合 | 已解析 |
-| [09-13](0913.md) | SDN北向/南向/东西向接口 | 已解析 |
-| [09-14](0914.md) | HTTP场景的分层可靠机制 | 已解析 |
-| [09-15](0915.md) | 最长前缀匹配先筛选后比较 | 已解析 |
-| [09-16](0916.md) | 8B应用数据与以太网最小帧 | 已解析 |
-| [09-17](0917.md) | 聚合空洞、默认路由环路与黑洞 | 已解析 |
-| [09-18](0918.md) | 三段链路的最优分组长度 | 已解析 |
-| [09-19](0919.md) | 全双工与Hub实际碰撞域 | 已解析 |
-| [09-20](0920.md) | TCP最大文件与封装发送时间 | 已解析 |
-| [09-21](0921.md) | DHCP中继的外层源与giaddr | 已解析 |
-| [09-22](0922.md) | IP首部与MAC两次填充 | 已解析 |
-| [09-23](0923.md) | 有线与无线传输媒体 | 解析待核对 |
-| [09-24](0924.md) | 曼彻斯特转差分曼彻斯特波形 | 解析待核对 |
-| [09-25](0925.md) | 卫星链路GBN序号位数 | 解析待核对 |
-| [09-26](0926.md) | APSK星座点与比特率 | 解析待核对 |
-| [09-27](0927.md) | 网络设备最高工作层次 | 解析待核对 |
-| [09-28](0928.md) | 拓扑中集线器、交换机、路由器选择 | 解析待核对 |
-| [09-29](0929.md) | OSPF区域与链路状态数据库 | 解析待核对 |
-| [09-30](0930.md) | VLAN与广播域、三层转发 | 解析待核对 |
-| [10-01](1001.md) | IPv6基本首部取消的字段 | 解析待核对 |
-| [10-02](1002.md) | IPv4源地址合法性 | 解析待核对 |
-| [10-03](1003.md) | CRC生成多项式与FCS | 解析待核对 |
-| [10-04](1004.md) | 跨网段路由、ARP与Ping综合题 | 解析待核对 |
-| [10-05](1005.md) | 0.0.0.0的几种含义 | 解析待核对 |
-| [10-06](1006.md) | CDMA码片序列与发送比特 | 解析待核对 |
-| [10-07](1007.md) | GBN与SR的窗口和信道利用率 | 解析待核对 |
-| [10-08](1008.md) | 以太网、IP、TCP报文综合题 | 解析待核对 |
-| [10-09](1009.md) | ASK、PSK、FSK与DPSK基本状态 | 解析待核对 |
-| [10-10](1010.md) | QAM星座图与码元比特 | 解析待核对 |
-| [10-11](1011.md) | IPv4再次分片的标志和偏移 | 解析待核对 |
-| [10-12](1012.md) | UDP首部解码与DNS端口 | 解析待核对 |
-| [10-13](1013.md) | IPv6地址压缩与零字段 | 解析待核对 |
-| [10-14](1014.md) | 广播MAC地址与协议报文 | 解析待核对 |
-| [10-15](1015.md) | IP地址与子网掩码导致的通信故障 | 解析待核对 |
-| [10-16](1016.md) | IP多播、组成员与IGMP | 解析待核对 |
-| [10-17](1017.md) | 多址接入与频分复用 | 解析待核对 |
-| [10-18](1018.md) | 路由、OSPF、HTTP综合题 | 解析待核对 |
-| [10-19](1019.md) | 服务访问点SAP的含义 | 解析待核对 |
-| [10-20](1020.md) | URL结构与HTTPS端口 | 解析待核对 |
-| [10-21](1021.md) | TCP连接建立与释放 | 解析待核对 |
-| [10-22](1022.md) | 时延带宽积与往返时延 | 解析待核对 |
-| [10-23](1023.md) | CSMA/CD与CSMA/CA的根本差别 | 解析待核对 |
-| [10-24](1024.md) | TCP重复ACK、拥塞窗口和发送窗口 | 解析待核对 |
-| [10-25](1025.md) | CSMA/CA成功发送后的帧间间隔 | 解析待核对 |
-| [10-26](1026.md) | NAT转换中TCP连接的地址与端口 | 解析待核对 |
-| [10-27](1027.md) | 受限无线传感器网络的多址接入 | 解析待核对 |
-| [10-28](1028.md) | 滑动窗口序号字段位数 | 解析待核对 |
-| [10-29](1029.md) | OSPF Hello报文的目的MAC地址 | 解析待核对 |
-| [10-30](1030.md) | Cookie的存储和作用 | 解析待核对 |
-| [10-31](1031.md) | 数据链路层差错检测技术 | 解析待核对 |
-| [11-01](1101.md) | 跨自治系统路由、分片与OSPF综合题 | 解析待核对 |
-| [11-02](1102.md) | 客户/服务器模型 | 解析待核对 |
-| [11-03](1103.md) | FTP被动模式的数据连接端口 | 解析待核对 |
-| [11-04](1104.md) | DHCP的四步报文顺序 | 解析待核对 |
-| [11-05](1105.md) | OSPF邻接建立与链路状态同步顺序 | 解析待核对 |
-| [11-06](1106.md) | 码距与检错、纠错能力 | 解析待核对 |
-| [11-07](1107.md) | FTP的TCP连接次数、端口与工作模式 | 解析待核对 |
-| [11-08](1108.md) | RIP、DNS、POP3和DHCP的传输层协议 | 解析待核对 |
-| [11-09](1109.md) | 路由表与IP数据报的最小初始TTL | 解析待核对 |
-| [11-10](1110.md) | CSMA/CD二进制指数退避的重传碰撞概率 | 解析待核对 |
-| [11-11](1111.md) | TCP握手状态与携带数据时的序号计算 | 解析待核对 |
-| [11-12](1112.md) | TCP主动关闭时的状态迁移 | 解析待核对 |
-| [11-13](1113.md) | CRC生成多项式的二进制表示与约束 | 解析待核对 |
-| [11-14](1114.md) | FTP建连、TCP拥塞窗口与传输时间综合题 | 解析待核对 |
-| [11-15](1115.md) | OSPF的SPF、区域划分与链路状态通告 | 解析待核对 |
-| [11-16](1116.md) | 令牌环网的访问机制与令牌持有 | 解析待核对 |
-| [11-17](1117.md) | 按TCP拥塞窗口序列判断发送轮次和拥塞控制阶段 | 解析待核对 |
-| [11-18](1118.md) | TCP连接释放与TIME-WAIT计时器 | 解析待核对 |
-| [11-19](1119.md) | PPP帧FCS的计算方法 | 解析待核对 |
-| [11-20](1120.md) | IPv4和TCP封装下的最大应用层PDU | 解析待核对 |
-| [11-21](1121.md) | DHCP可分配的网络配置参数 | 解析待核对 |
-| [11-22](1122.md) | DHCP、DNS、HTTP、交换表与NAT综合题 | 解析待核对 |
-| [11-23](1123.md) | SDN控制平面、数据平面与南北向接口 | 解析待核对 |
-| [11-24](1124.md) | IPv4与IPv6首部、寻址及配套协议 | 解析待核对 |
-| [11-25](1125.md) | OpenFlow 1.0流表的匹配字段 | 解析待核对 |
-| [11-26](1126.md) | 100 Mb/s以太网的CSMA/CD退避时间 | 解析待核对 |
-| [11-27](1127.md) | P-坚持CSMA中单站成功发送的概率 | 解析待核对 |
-| [11-28](1128.md) | 802.11一次对话内的帧间间隔 | 解析待核对 |
-| [11-29](1129.md) | RIP收到来自原下一跳的路由更新 | 解析待核对 |
-| [11-30](1130.md) | 跨网段的IPv4地址区间计数与CIDR块大小 | 解析待核对 |
+| 日期 | 考点 | 所属分册 | 题图 | 原视频 | 408 难度对标 |
+| --- | --- | --- | --- | --- | --- |
+| 09-07 | 分层网络体系结构 | [Part 01](part01-overview-phy.md) | [切图](crops/0907.png) | [视频](https://www.bilibili.com/video/BV1p2b46oEBq/) | 对标真题 |
+| 09-08 | 香农定理与时延带宽积 | [Part 01](part01-overview-phy.md) | [切图](crops/0908.png) | [视频](https://www.bilibili.com/video/BV1EqbN6sE5Y/) | 对标真题 |
+| 09-09 | 海明码校验位数 | [Part 02](part02-datalink.md) | [切图](crops/0909.png) | [视频](https://www.bilibili.com/video/BV1Xqbg6fE2M/) | 低于真题 |
+| 09-10 | CSMA/CD最短帧长与信道容量 | [Part 02](part02-datalink.md) | [切图](crops/0910.png) | [视频](https://www.bilibili.com/video/BV1PmYh67ENC/) | 略高于真题 |
+| 09-11 | CIDR变长子网划分 | [Part 03](part03-network.md) | [切图](crops/0911.png) | [视频](https://www.bilibili.com/video/BV16eYu62E9m/) | 对标真题 |
+| 09-12 | CIDR精确路由聚合 | [Part 03](part03-network.md) | [切图](crops/0912.png) | [视频](https://www.bilibili.com/video/BV1iaY56WEZd/) | 对标真题 |
+| 09-13 | SDN控制面接口分类 | [Part 03](part03-network.md) | [切图](crops/0913.png) | [视频](https://www.bilibili.com/video/BV1s2Y96jEWS/) | 对标真题 |
+| 09-14 | 各层可靠传输机制辨析 | [Part 05](part05-cross-layer.md) | [切图](crops/0914.png) | [视频](https://www.bilibili.com/video/BV1kRYY6nEPo/) | 对标真题 |
+| 09-15 | 路由表最长前缀匹配 | [Part 03](part03-network.md) | [切图](crops/0915.png) | [视频](https://www.bilibili.com/video/BV1YTeL6pE9Z/) | 低于真题 |
+| 09-16 | 协议封装与传输效率 | [Part 05](part05-cross-layer.md) | [切图](crops/0916.png) | [视频](https://www.bilibili.com/video/BV14zex63EmJ/) | 对标真题 |
+| 09-17 | 静态路由配置与聚合防环 | [Part 03](part03-network.md) | [切图](crops/0917.png) | [视频](https://www.bilibili.com/video/BV1jfeA6FEUw/) | 略高于真题 |
+| 09-18 | 分组交换最优载荷长度 | [Part 01](part01-overview-phy.md) | [切图](crops/0918.png) | [视频](https://www.bilibili.com/video/BV1fNek6BEYf/) | 略高于真题 |
+| 09-19 | 全双工下冲突域与广播域 | [Part 02](part02-datalink.md) | [切图](crops/0919.png) | [视频](https://www.bilibili.com/video/BV1z9e26HE6N/) | 略高于真题 |
+| 09-20 | TCP序号空间与传输时延 | [Part 04](part04-transport-app.md) | [切图](crops/0920.png) | [视频](https://www.bilibili.com/video/BV1ieee62E6u/) | 对标真题 |
+| 09-21 | DHCP中继代理报文IP地址 | [Part 04](part04-transport-app.md) | [切图](crops/0921.png) | [视频](https://www.bilibili.com/video/BV1Duei6rEbm/) | 略高于真题 |
+| 09-22 | IP首部对齐与最小帧长 | [Part 05](part05-cross-layer.md) | [切图](crops/0922.png) | [视频](https://www.bilibili.com/video/BV1HthB64EjY/) | 对标真题 |
+| 09-23 | 导向与非导向传输媒体 | [Part 01](part01-overview-phy.md) | [切图](crops/0923.png) | [视频](https://www.bilibili.com/video/BV1umhs6KE9L/) | 低于真题 |
+| 09-24 | 曼彻斯特与差分曼彻斯特 | [Part 01](part01-overview-phy.md) | [切图](crops/0924.png) | [视频](https://www.bilibili.com/video/BV1G1h46LEhz/) | 对标真题 |
+| 09-25 | GBN协议序号比特数计算 | [Part 02](part02-datalink.md) | [切图](crops/0925.png) | [视频](https://www.bilibili.com/video/BV1DYaw6gEYb/) | 对标真题 |
+| 09-26 | APSK星座图与比特率 | [Part 01](part01-overview-phy.md) | [切图](crops/0926.png) | [视频](https://www.bilibili.com/video/BV11fag6sEF7/) | 对标真题 |
+| 09-27 | 网络互连设备层次排序 | [Part 01](part01-overview-phy.md) | [切图](crops/0927.png) | [视频](https://www.bilibili.com/video/BV1Thh264EDp/) | 低于真题 |
+| 09-28 | 子网划分与互连设备选型 | [Part 05](part05-cross-layer.md) | [切图](crops/0928.png) | [视频](https://www.bilibili.com/video/BV1s9h16QE7U/) | 对标真题 |
+| 09-29 | OSPF区域划分与路由器角色 | [Part 03](part03-network.md) | [切图](crops/0929.png) | [视频](https://www.bilibili.com/video/BV1K9h16XEPw/) | 对标真题 |
+| 09-30 | VLAN广播域与Trunk原理 | [Part 02](part02-datalink.md) | [切图](crops/0930.png) | [视频](https://www.bilibili.com/video/BV1y9h16QEQp/) | 对标真题 |
+| 10-01 | IPv6与IPv4首部字段对比 | [Part 03](part03-network.md) | [切图](crops/1001.png) | [视频](https://www.bilibili.com/video/BV1pfh16EE4T/) | 对标真题 |
+| 10-02 | 特殊与私有IPv4地址辨析 | [Part 03](part03-network.md) | [切图](crops/1002.png) | [视频](https://www.bilibili.com/video/BV1pfh16EE8e/) | 对标真题 |
+| 10-03 | 零比特填充与CRC计算 | [Part 02](part02-datalink.md) | [切图](crops/1003.png) | [视频](https://www.bilibili.com/video/BV1ejHa6MEHh/) | 对标真题 |
+| 10-04 | 静态路由表与PING/ARP综合 | [Part 05](part05-cross-layer.md) | [切图](crops/1004.png) | [视频](https://www.bilibili.com/video/BV1x5HY6tECb/) | 对标真题 |
+| 10-05 | 特殊IP地址0.0.0.0的用途 | [Part 03](part03-network.md) | [切图](crops/1005.png) | [视频](https://www.bilibili.com/video/BV1shHr6UEqr/) | 对标真题 |
+| 10-06 | CDMA码片解码 | [Part 02](part02-datalink.md) | [切图](crops/1006.png) | [视频](https://www.bilibili.com/video/BV1YjHn6BE1Q/) | 对标真题 |
+| 10-07 | GBN与SR信道利用率 | [Part 02](part02-datalink.md) | [切图](crops/1007.png) | [视频](https://www.bilibili.com/video/BV1zqpF64EFh/) | 对标真题 |
+| 10-08 | 以太网IP与TCP抓包解析 | [Part 05](part05-cross-layer.md) | [切图](crops/1008.png) | [视频](https://www.bilibili.com/video/BV1dCHU6XEqo/) | 略高于真题 |
+| 10-09 | 二进制数字调制方式 | [Part 01](part01-overview-phy.md) | [切图](crops/1009.png) | [视频](https://www.bilibili.com/video/BV1R8HQ6FEUX/) | 低于真题 |
+| 10-10 | QAM星座图与格雷码 | [Part 01](part01-overview-phy.md) | [切图](crops/1010.png) | [视频](https://www.bilibili.com/video/BV1r8pa6HECF/) | 对标真题 |
+| 10-11 | IPv4数据报二次分片 | [Part 03](part03-network.md) | [切图](crops/1011.png) | [视频](https://www.bilibili.com/video/BV1nkpL6uEzc/) | 对标真题 |
+| 10-12 | UDP首部十六进制解析 | [Part 04](part04-transport-app.md) | [切图](crops/1012.png) | [视频](https://www.bilibili.com/video/BV1vEpQ6hETc/) | 对标真题 |
+| 10-13 | IPv6地址零压缩展开 | [Part 03](part03-network.md) | [切图](crops/1013.png) | [视频](https://www.bilibili.com/video/BV1Nhpf6iEzm/) | 低于真题 |
+| 10-14 | 广播MAC帧封装协议识别 | [Part 05](part05-cross-layer.md) | [切图](crops/1014.png) | [视频](https://www.bilibili.com/video/BV1ofpk6GEtz/) | 对标真题 |
+| 10-15 | 子网划分与通信故障排查 | [Part 03](part03-network.md) | [切图](crops/1015.png) | [视频](https://www.bilibili.com/video/BV1tSJr6UE7s/) | 对标真题 |
+| 10-16 | IP多播与IGMP概念辨析 | [Part 03](part03-network.md) | [切图](crops/1016.png) | [视频](https://www.bilibili.com/video/BV1r9J26HEjX/) | 略高于真题 |
+| 10-17 | 信道划分多路复用辨析 | [Part 02](part02-datalink.md) | [切图](crops/1017.png) | [视频](https://www.bilibili.com/video/BV1mDJ86EEaQ/) | 低于真题 |
+| 10-18 | 子网路由协议与HTTP时延综合 | [Part 05](part05-cross-layer.md) | [切图](crops/1018.png) | [视频](https://www.bilibili.com/video/BV1S7Ji6KEgE/) | 略高于真题 |
+| 10-19 | 服务访问点SAP概念辨析 | [Part 01](part01-overview-phy.md) | [切图](crops/1019.png) | [视频](https://www.bilibili.com/video/BV1MGn76DEQF/) | 对标真题 |
+| 10-20 | URL格式与分层封装 | [Part 04](part04-transport-app.md) | [切图](crops/1020.png) | [视频](https://www.bilibili.com/video/BV1MQJR6REB8/) | 低于真题 |
+| 10-21 | TCP连接建立与释放 | [Part 04](part04-transport-app.md) | [切图](crops/1021.png) | [视频](https://www.bilibili.com/video/BV1M3nK6QEiB/) | 对标真题 |
+| 10-22 | 发送时延与时延带宽积 | [Part 01](part01-overview-phy.md) | [切图](crops/1022.png) | [视频](https://www.bilibili.com/video/BV1Coni6aEo6/) | 对标真题 |
+| 10-23 | CSMA/CD与CSMA/CA对比 | [Part 02](part02-datalink.md) | [切图](crops/1023.png) | [视频](https://www.bilibili.com/video/BV1FAnx6fEgG/) | 低于真题 |
+| 10-24 | TCP拥塞控制与发送窗口 | [Part 04](part04-transport-app.md) | [切图](crops/1024.png) | [视频](https://www.bilibili.com/video/BV1vUnY63EFX/) | 对标真题 |
+| 10-25 | 802.11连续发送退避 | [Part 02](part02-datalink.md) | [切图](crops/1025.png) | [视频](https://www.bilibili.com/video/BV158HK6YELN/) | 对标真题 |
+| 10-26 | NAPT端口与IP地址转换 | [Part 03](part03-network.md) | [切图](crops/1026.png) | [视频](https://www.bilibili.com/video/BV1NrnX6mESH/) | 对标真题 |
+| 10-27 | 多址接入协议工程选型 | [Part 02](part02-datalink.md) | [切图](crops/1027.png) | [视频](https://www.bilibili.com/video/BV1EbHc6ZE2g/) | 对标真题 |
+| 10-28 | 高速网络序号绕回与位数 | [Part 04](part04-transport-app.md) | [切图](crops/1028.png) | [视频](https://www.bilibili.com/video/BV1Wbxu6vE9w/) | 略高于真题 |
+| 10-29 | OSPF组播IP到MAC映射 | [Part 03](part03-network.md) | [切图](crops/1029.png) | [视频](https://www.bilibili.com/video/BV18VxE6qEJA/) | 略高于真题 |
+| 10-30 | HTTP Cookie机制与作用 | [Part 04](part04-transport-app.md) | [切图](crops/1030.png) | [视频](https://www.bilibili.com/video/BV1AnxN6sER2/) | 低于真题 |
+| 10-31 | 各层协议检错技术汇总 | [Part 05](part05-cross-layer.md) | [切图](crops/1031.png) | [视频](https://www.bilibili.com/video/BV1LDxe64EXT/) | 低于真题 |
+| 11-01 | 自治系统路由与IP分片综合 | [Part 03](part03-network.md) | [切图](crops/1101.png) | [视频](https://www.bilibili.com/video/BV1Cuxk64EeU/) | 对标真题 |
+| 11-02 | 客户/服务器(C/S)模型 | [Part 04](part04-transport-app.md) | [切图](crops/1102.png) | [视频](https://www.bilibili.com/video/BV15qxx6PEt8/) | 低于真题 |
+| 11-03 | FTP被动模式数据端口 | [Part 04](part04-transport-app.md) | [切图](crops/1103.png) | [视频](https://www.bilibili.com/video/BV1Cy4c6LEbY/) | 对标真题 |
+| 11-04 | DHCP报文交互顺序 | [Part 04](part04-transport-app.md) | [切图](crops/1104.png) | [视频](https://www.bilibili.com/video/BV19fxm6tEaW/) | 低于真题 |
+| 11-05 | OSPF分组交互顺序 | [Part 03](part03-network.md) | [切图](crops/1105.png) | [视频](https://www.bilibili.com/video/BV1cRx96xEQr/) | 对标真题 |
+| 11-06 | 海明码距与检纠错能力 | [Part 02](part02-datalink.md) | [切图](crops/1106.png) | [视频](https://www.bilibili.com/video/BV1wT4v6zEtN/) | 对标真题 |
+| 11-07 | FTP连接次数与工作模式 | [Part 04](part04-transport-app.md) | [切图](crops/1107.png) | — | 对标真题 |
+| 11-08 | 常见协议的传输层协议 | [Part 05](part05-cross-layer.md) | [切图](crops/1108.png) | — | 对标真题 |
+| 11-09 | 路由表匹配与最小TTL | [Part 03](part03-network.md) | [切图](crops/1109.png) | — | 对标真题 |
+| 11-10 | CSMA/CD退避重传概率 | [Part 02](part02-datalink.md) | [切图](crops/1110.png) | — | 略高于真题 |
+| 11-11 | TCP三次握手状态与序号 | [Part 04](part04-transport-app.md) | [切图](crops/1111.png) | — | 对标真题 |
+| 11-12 | TCP四次挥手状态转换 | [Part 04](part04-transport-app.md) | [切图](crops/1112.png) | — | 低于真题 |
+| 11-13 | CRC生成多项式合法性 | [Part 02](part02-datalink.md) | [切图](crops/1113.png) | — | 对标真题 |
+| 11-14 | FTP与TCP拥塞控制综合 | [Part 05](part05-cross-layer.md) | [切图](crops/1114.png) | — | 对标真题 |
+| 11-15 | OSPF协议基本特性 | [Part 03](part03-network.md) | [切图](crops/1115.png) | — | 对标真题 |
+| 11-16 | 令牌环网介质访问控制 | [Part 02](part02-datalink.md) | [切图](crops/1116.png) | — | 低于真题 |
+| 11-17 | TCP拥塞控制 | [Part 04](part04-transport-app.md) | [切图](crops/1117.png) | — | 对标真题 |
+| 11-18 | TCP计时器 | [Part 04](part04-transport-app.md) | [切图](crops/1118.png) | — | 低于真题 |
+| 11-19 | PPP帧FCS校验 | [Part 02](part02-datalink.md) | [切图](crops/1119.png) | — | 低于真题 |
+| 11-20 | IPv4与TCP最大载荷 | [Part 05](part05-cross-layer.md) | [切图](crops/1120.png) | — | 对标真题 |
+| 11-21 | DHCP配置参数 | [Part 04](part04-transport-app.md) | [切图](crops/1121.png) | — | 对标真题 |
+| 11-22 | DHCP/DNS/交换机/NAT综合 | [Part 05](part05-cross-layer.md) | [切图](crops/1122.png) | — | 对标真题 |
+| 11-23 | SDN体系结构 | [Part 03](part03-network.md) | [切图](crops/1123.png) | — | 对标真题 |
+| 11-24 | IPv4与IPv6对比 | [Part 03](part03-network.md) | [切图](crops/1124.png) | — | 对标真题 |
+| 11-25 | OpenFlow1.0流表字段 | [Part 03](part03-network.md) | [切图](crops/1125.png) | — | 显著高于真题/工程拓展 |
+| 11-26 | CSMA/CD二进制指数退避 | [Part 02](part02-datalink.md) | [切图](crops/1126.png) | — | 对标真题 |
+| 11-27 | P-坚持CSMA概率极值 | [Part 02](part02-datalink.md) | [切图](crops/1127.png) | — | 略高于真题 |
+| 11-28 | 802.11帧间间隔SIFS | [Part 02](part02-datalink.md) | [切图](crops/1128.png) | — | 低于真题 |
+| 11-29 | RIP距离向量更新规则 | [Part 03](part03-network.md) | [切图](crops/1129.png) | — | 对标真题 |
+| 11-30 | IP地址段计数与CIDR | [Part 03](part03-network.md) | [切图](crops/1130.png) | — | 对标真题 |
